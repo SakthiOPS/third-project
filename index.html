@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Army School Student Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container" id="loginContainer">
+        <h1>ARMY SCHOOL</h1>
+        <h2>STUDENT LOGIN PORTAL</h2>
+        <hr class="line">
+        <p class="subtitle">WELCOME TO ACADEMY MANAGEMENT SYSTEM</p>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="username">STUDENT ID</label>
+                <input type="text" id="username" placeholder="Enter your ID (5-25 characters)" required>
+                <small id="userError" class="error-msg"></small>
+            </div>
+
+
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+                <small id="passError" class="error-msg"></small>
+            </div>
+
+            <div class="form-options">
+                <label class="remember-me">
+                    <input type="checkbox" name="remember"> Remember me
+                </label>
+                <a href="#forgot" class="forgot-link">Forgot Password?</a>
+            </div>
+
+
+            <button type="submit" class="btn-submit">Login</button>
+        </form>
+    </div>
+
+    <div class="dashboard-container id-hidden" id="dashboardSection">
+        <h1>ARMY SCHOOL CAMPUS</h1>
+        <h2>STUDENT MANAGEMENT DASHBOARD</h2>
+        <hr class="line">
+
+        <div class="box-navigation">
+            <button class="nav-box" onclick="showTab('studentDetails')">
+                <span class="icon">📊</span>
+                <h3>STUDENT DETAILS🧑🏻‍🎓</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('contactDetails')">
+                <span class="icon">📞</span>
+                <h3>CONTACT DETAILS🔎</h3>
+            </button>
+            <button class="nav-box" onclick="showTab('examRanking')">
+                <span class="icon">🏆</span>
+                <h3>EXAM RANKING🥇</h3>
+            </button>
+        </div>
+
+
+
+        <div class="content-display-box">
+            <div id="studentDetails" class="tab-content active-tab">
+                <h3>📋 STUDENTS INFORMATION RECORDS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Name</th>
+                            <th>Register Number</th>
+                            <th>Age</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Roshini</td>
+                            <td>U242530</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Sakthivel</td>
+                            <td>U242531</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Divya Bharathi</td>
+                            <td>U242532</td>
+                            <td>18</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Nithisha</td>
+                            <td>U242533</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Ajay Kumar</td>
+                            <td>u242534</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>yogesh varan</td>
+                            <td>u242535</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>sivasakthi</td>
+                            <td>u242536</td>
+                            <td>18</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>ragul</td>
+                            <td>u242537</td>
+                            <td>19</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>hari</td>
+                            <td>u242538</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>arsadh</td>
+                            <td>u242539</td>
+                            <td>19</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+
+
+            <div id="contactDetails" class="tab-content">
+                <h3>📞 STUDENTS CONTACT RECORDS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Name</th>
+                            <th>Phone Number</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Roshini</td>
+                            <td>9876543210</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Sakthiivel</td>
+                            <td>9123456789</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Divya Bharathi</td>
+                            <td>9445566778</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Nithisha</td>
+                            <td>8122334455</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Vijay Kumar</td>
+                            <td>7012345678</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Rajesh K</td>
+                            <td>9003344551</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Ananya Sri</td>
+                            <td>8877665544</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Manoj Kumar</td>
+                            <td>9566778899</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Kavin Raj</td>
+                            <td>6388990011</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Priya D</td>
+                            <td>7708899223</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="examRanking" class="tab-content">
+                <h3>🏆 Top Exam Performers (Out of 100)</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Name</th>
+                            <th>Marks Obtained</th>
+                            <th>Grade</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>🥇 1</td>
+                            <td>Roshini</td>
+                            <td>98</td>
+                            <td>A+</td>
+                        </tr>
+                        <tr>
+                            <td>🥈 2</td>
+                            <td>Sakthivel</td>
+                            <td>95</td>
+                            <td>A+</td>
+                        </tr>
+                        <tr>
+                            <td>🥉 3</td>
+                            <td>Santhosh</td>
+                            <td>92</td>
+                            <td>A+</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Ananya Sri</td>
+                            <td>88</td>
+                            <td>A</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Nithisha</td>
+                            <td>85</td>
+                            <td>A</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Priya D</td>
+                            <td>82</td>
+                            <td>A</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Rajesh K</td>
+                            <td>79</td>
+                            <td>B</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Manoj Kumar</td>
+                            <td>75</td>
+                            <td>B</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Vijay Kumar</td>
+                            <td>72</td>
+                            <td>B</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Kavin Raj</td>
+                            <td>68</td>
+                            <td>C</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+    <div id="applyForm" class="tab-content">
+        <h4>📝 New Student Admission</h4>
+        <form class="admission-form">
+            <input type="text" placeholder="Full Name" required>
+            <input type="number" placeholder="Age" required>
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+            <input type="text" placeholder="Place" required>
+            <input type="text" placeholder="Country" required>
+            <input type="text" placeholder="Father's Name" required>
+            <input type="text" placeholder="Mother's Name" required>
+            <input type="tel" placeholder="Contact Number" required>
+            <button type="submit" class="btn-submit">Submit Application</button>
+        </form>
+    </div>
+    </div>
+
+    <div id="emailList" class="tab-content">
+        <h3>📧 Student Email Contacts</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email ID</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Suthees</td>
+                    <td>suthees@email.com</td>
+                </tr>
+                <tr>
+                    <td>Santhosh</td>
+                    <td>santhosh@email.com</td>
+                </tr>
+                <tr>
+                    <td>Divya Bharathi</td>
+                    <td>divya@email.com</td>
+                </tr>
+                <tr>
+                    <td>Nithisha</td>
+                    <td>nithisha@email.com</td>
+                </tr>
+                <tr>
+                    <td>Vijay Kumar</td>
+                    <td>vijay@email.com</td>
+                </tr>
+                <tr>
+                    <td>Rajesh K</td>
+                    <td>rajesh@email.com</td>
+                </tr>
+                <tr>
+                    <td>Ananya Sri</td>
+                    <td>ananya@email.com</td>
+                </tr>
+                <tr>
+                    <td>Manoj Kumar</td>
+                    <td>manoj@email.com</td>
+                </tr>
+                <tr>
+                    <td>Kavin Raj</td>
+                    <td>kavin@email.com</td>
+                </tr>
+                <tr>
+                    <td>Priya D</td>
+                    <td>priya@email.com</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    </div>
+
+    <div id="feesDetails" class="tab-content">
+        <h5>💰 Fees Structure</h5>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Amount Paid</th>
+                    <th>Amount Successful</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Roshini</td>
+                    <td>₹40,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Sakthivel</td>
+                    <td>₹30,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Divya Bharathi</td>
+                    <td>₹20,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Nithisha</td>
+                    <td>₹35,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Vijay Kumar</td>
+                    <td>₹30,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Rajesh K</td>
+                    <td>₹20,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Ananya Sri</td>
+                    <td>₹40,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Manoj Kumar</td>
+                    <td>₹25,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Kavin Raj</td>
+                    <td>₹30,000</td>
+                    <td>✅</td>
+                </tr>
+                <tr>
+                    <td>Priya D</td>
+                    <td>₹20,000</td>
+                    <td>✅</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
